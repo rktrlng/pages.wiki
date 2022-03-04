@@ -1,1 +1,3 @@
-new page 1
+# page 1
+
+Go back [Home](https://github.com/rktrlng/pages/wiki).
